@@ -27,4 +27,9 @@ public class AvaliacaoService {
     public List<Avaliacao> listarAvaliacoes() {
         return avaliacaoDAO.listarTodas();
     }
+
+    // ⭐ MÉTODO PARA TESTE UNITÁRIO
+    public double calcularMediaNotas(double n1, double n2) {
+        return (n1 + n2) / 2;
+    }
 }
